@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question Palette</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f4f4f4;
+        }
+
+        .palette {
+            display: grid;
+            grid-template-columns: repeat(6, 50px);
+            gap: 10px;
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .question {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+            color:#232523  ;
+            background-color: #cdc3c1 ;
+            border: 1px solid: #cdc3c1;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .question:hover {
+            background-color: #28ad22 ;
+            transform: scale(1.1);
+        }
+
+        .question.answered {
+            background-color: #28a745;
+            border-color: #1c7c30;
+        }
+
+        .question.unanswered {
+            background-color: #dc3545;
+            border-color: #a71d2a;
+        }
+    </style>
+</head>
+<body>
+    <div class="palette">
+        <!-- Generate 30 question buttons -->
+        <div class="question">1</div>
+        <div class="question">2</div>
+        <div class="question">3</div>
+        <div class="question">4</div>
+        <div class="question">5</div>
+        <div class="question">6</div>
+        <div class="question">7</div>
+        <div class="question">8</div>
+        <div class="question">9</div>
+        <div class="question">10</div>
+        <div class="question">11</div>
+        <div class="question">12</div>
+        <div class="question">13</div>
+        <div class="question">14</div>
+        <div class="question">15</div>
+        <div class="question">16</div>
+        <div class="question">17</div>
+        <div class="question">18</div>
+        <div class="question">19</div>
+        <div class="question">20</div>
+        <div class="question">21</div>
+        <div class="question">22</div>
+        <div class="question">23</div>
+        <div class="question">24</div>
+        <div class="question">25</div>
+        <div class="question">26</div>
+        <div class="question">27</div>
+        <div class="question">28</div>
+        <div class="question">29</div>
+        <div class="question">30</div>
+    </div>
+</body>
+</html>

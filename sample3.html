@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Subject Selector</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      .dropdown-container {
+        position: relative;
+        display: inline-block;
+      }
+      .subject-button {
+        padding: 10px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+      }
+      .subject-button:hover {
+        background-color: #45a049;
+        transform: scale(1.05);
+      }
+      .dropdown-options {
+        display: none;
+        position: absolute;
+        top: 50px;
+        left: 0;
+        background-color: white;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+      .dropdown-options a {
+        display: block;
+        padding: 10px 20px;
+        text-decoration: none;
+        font-size: 16px;
+        color: #333;
+        transition: background-color 0.2s;
+        cursor: pointer;
+      }
+      .dropdown-options a:hover {
+        background-color: #f0f0f0;
+      }
+      #toggle-dropdown:checked ~ .dropdown-options {
+        display: block;
+      }
+      #toggle-dropdown {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="dropdown-container">
+      <!-- Invisible Checkbox for toggling -->
+      <input type="checkbox" id="toggle-dropdown" />
+      <!-- Subject Button -->
+      <label for="toggle-dropdown" class="subject-button" id="subject-button">Select Subject</label>
+      <!-- Dropdown Options -->
+      <div class="dropdown-options">
+        <a href="#aptitude" onclick="updateButtonText('Aptitude')">Aptitude</a>
+        <a href="#reasoning" onclick="updateButtonText('Reasoning')">Reasoning</a>
+        <a href="#english" onclick="updateButtonText('English')">English</a>
+      </div>
+    </div>
+
+    <script>
+      // JavaScript function to update button text
+      function updateButtonText(subject) {
+        const button = document.getElementById('subject-button');
+        button.textContent = subject; // Update button text
+        document.getElementById('toggle-dropdown').checked = false; // Close dropdown
+      }
+    </script>
+  </body>
+</html>

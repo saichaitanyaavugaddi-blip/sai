@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Type the Alphabets</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        input[type="text"] {
+            font-size: 24px;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Type the Alphabets</h1>
+    <p>Start typing the alphabet (A-Z):</p>
+    <input type="text" id="alphabetInput" placeholder="A-Z" maxlength="1">
+    <p id="feedback"></p>
+
+    <script>
+        const inputField = document.getElementById('alphabetInput');
+        const feedback = document.getElementById('feedback');
+
+        inputField.addEventListener('input', function() {
+            const value = inputField.value.toUpperCase();
+            if (value.match(/[A-Z]/)) {
+                feedback.textContent = 'Good job! You typed: ' + value;
+            } else if (value === '') {
+                feedback.textContent = '';
+            } else {
+                feedback.textContent = 'Please type a letter from A to Z';
+            }
+        });
+    </script>
+</body>
+</html>
